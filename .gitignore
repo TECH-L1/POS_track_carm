@@ -9,3 +9,12 @@ __pycache__/
 
 # OS
 .DS_Store
+# 영상/대용량 미디어는 git에 올리지 않는다 (외부 스토리지 사용)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.bag
+.env
+.env.*
+!.env.example
